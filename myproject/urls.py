@@ -21,5 +21,8 @@ from invoice import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('about/', admin.site.urls,name='about'),
-    path('home/',views.showinvoices ,name='home'),
+    path('invoices/',views.showinvoices ,name='home'),
+    path('profile/',views.custprof ,name='profile'),
+    path('contact/',views.contact ,name='contact'),
 ]
+ 

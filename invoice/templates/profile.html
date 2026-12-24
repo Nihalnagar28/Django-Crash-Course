@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User_profile</title>
+</head>
+<body>
+    <h1>
+      Here are all invoices
+    </h1>
+    {% for invoice in all_invoices %}
+        <p>Invoice: {{invoice.number}} {{invoice.customer}} {{invoice.amount}} 
+        </p>
+          {% if invoice.amount > 5000 %}
+        <p>bada bill</p>
+    {% else %}
+        <p>chota bill</p>
+    {% endif %}
+    {% endfor %}
+  
+  
+</body>
+</html>
